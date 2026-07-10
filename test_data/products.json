@@ -1,0 +1,23 @@
+[
+  {
+    "title" : "Laptop",
+    "price" : 75000,
+    "description" : "HP Pavilion Laptop",
+    "image" : "https://i.pravatar.cc",
+    "category" : "electronics"
+  },
+  {
+    "title" : "Keyboard",
+    "price" : 1500,
+    "description" : "Mechanical Keyboard",
+    "image" : "https://i.pravatar.cc",
+    "category" : "electronics"
+  },
+  {
+    "title" : "Headphones",
+    "price" : 3000,
+    "description" : "Wireless Headphones",
+    "image" : "https://i.pravatar.cc",
+    "category" : "electronics"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "title" : "API Automation",
+    "body": "Learning Python API Automation",
+    "userId" : 1
+  },
+  {
+    "title" : "Pytest Framework",
+    "body": "Working with requests library",
+    "userId" : 2
+  },
+  {
+    "title" : "JSON Schema",
+    "body": "Schema Validation Example",
+    "userId" : 3
+  }
+]
